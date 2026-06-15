@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emenike Charles Obi | Senior Health Data Scientist</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <img class="brand-logo" src="images/Logo_OEC.png" alt="Emenike Charles Obi logo" />
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="tagline">Senior Health Data Scientist | Infectious Disease Modeller</p>
+      <h1>Emenike Charles Obi</h1>
+      <h3 id="typingText">Health Data Science | Programme Analytics | Modelling</h3>
+
+      <p>
+        Computational infectious disease modeller, health data scientist and programme analytics professional
+        with over 9 years of experience applying mathematical modelling, statistical analysis, software development,
+        monitoring and evaluation, and stakeholder management to public health decision-making.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary-btn">Contact Me</a>
+        <a href="#projects" class="btn secondary-btn">View Projects</a>
+      </div>
+    </div>
+
+    <div class="hero-image">      
+      <img src="images/Obi pix.png" alt="Emenike Charles Obi" />
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>Professional Profile</h2>
+    <p>
+      I specialise in infectious disease modelling, health data science, malaria transmission modelling,
+      intervention optimisation, survey analytics, geospatial analysis, routine health data interpretation
+      and evidence translation for policy and implementation.
+    </p>
+
+    <p>
+      My work supports public health programmes by transforming complex data and model outputs into
+      clear, practical recommendations for decision-makers, programme managers, technical partners and
+      implementation teams.
+    </p>
+  </section>
+
+  <section class="section light-section" id="expertise">
+    <h2>Core Expertise</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Disease Modelling</h3>
+        <p>
+          Deterministic and stochastic models, malaria transmission dynamics, intervention scenario analysis,
+          vaccine and vector-control modelling, parameter estimation and sensitivity analysis.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Health Data Science</h3>
+        <p>
+          R, Python, MATLAB, C#, data cleaning, recoding, missingness assessment, weighting,
+          regression analysis, time-series analysis and reproducible reporting.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Geospatial Analytics</h3>
+        <p>
+          Spatial and spatio-temporal malaria risk analysis, indicator mapping, survey analytics,
+          programme performance analysis and results tracking.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Research Leadership</h3>
+        <p>
+          Technical supervision, mentorship, stakeholder management, M&E leadership, analytical protocol
+          development, technical reporting and partner coordination.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <h2>Professional Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Programme Associate, Health and Disease Modeller</h3>
+        <h4>Corona Management Systems | Jan 2024 - Present</h4>
+        <ul>
+          <li>Mentor fellows under the Nigeria Malaria Modelling Fellowship.</li>
+          <li>Lead monitoring, evaluation, results tracking and reporting activities.</li>
+          <li>Support malaria modelling studies assessing LLINs, IRS, larviciding and case management.</li>
+          <li>Translate model outputs into practical recommendations for malaria control.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Technical Lead / Supervisor, Malaria Consumer Survey Analytics</h3>
+        <h4>Corona Management Systems | 2024 - Present</h4>
+        <ul>
+          <li>Lead analysis and reporting for large-scale malaria consumer survey analytics.</li>
+          <li>Supervise data cleaning, recoding, weighting, descriptive analysis and tabulation.</li>
+          <li>Guide logistic regression, geospatial analysis and policy-relevant reporting.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Technical Assistant</h3>
+        <h4>Malaria Operational Research Expert Group | Oct 2024 - Present</h4>
+        <ul>
+          <li>Conduct research on malaria prevalence, intervention effectiveness and programme evidence.</li>
+          <li>Prepare technical presentations and evidence products for malaria decision-making.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Scientific / Software Developer</h3>
+        <h4>CypherCrescent Limited | Feb 2017 - Jan 2024</h4>
+        <ul>
+          <li>Developed mathematical and computational solutions for reservoir engineering workflows.</li>
+          <li>Built software tools using C#, WPF and numerical modelling methods.</li>
+          <li>Contributed to backend, frontend, testing and quality assurance activities.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light-section" id="projects">
+  <h2>Selected Projects</h2>
+  <p class="section-intro">
+    Selected research, modelling, analytics and capacity-building projects demonstrating experience in
+    infectious disease modelling, public health analytics, programme evidence generation and technical leadership.
+  </p>
+
+  <div class="filter-buttons">
+    <button onclick="filterProjects('all')">All</button>
+    <button onclick="filterProjects('malaria')">Malaria</button>
+    <button onclick="filterProjects('vaccine')">Vaccine</button>
+    <button onclick="filterProjects('survey')">Survey</button>
+    <button onclick="filterProjects('outbreak')">Outbreak</button>
+    <button onclick="filterProjects('capacity')">Capacity Building</button>
+  </div>
+
+  <div class="project-row">
+
+    <div class="card project malaria capacity">
+      <h3>Nigeria Malaria Modelling Fellowship</h3>
+      <p class="project-role">Role: Mentor and Instructor</p>
+      <p>
+        Supported the implementation of a national malaria modelling capacity-building programme by mentoring fellows
+        and delivering technical training on infectious disease modelling, R programming and analytical workflows for
+        disease data.
+      </p>
+      <ul>
+        <li>Mentored fellows on compartmental modelling for infectious diseases.</li>
+        <li>Taught Introduction to R for disease modelling.</li>
+        <li>Delivered sessions on overview of infectious disease modelling.</li>
+        <li>Supported analysis of compartmental modelling frameworks.</li>
+        <li>Taught Excel for disease modelling and model implementation.</li>
+        <li>Introduced fellows to time-series modelling for disease surveillance data.</li>
+      </ul>
+    </div>
+
+    <div class="card project malaria">
+      <h3>One Health-Based Malaria Transmission Modelling</h3>
+      <p class="project-role">Role: MSc Researcher / Modelling Lead</p>
+      <p>
+        Developed a mathematical modelling study to assess malaria transmission and control strategies in Kano State,
+        Nigeria, using a One Health lens to connect human, vector, environmental and intervention-related drivers of
+        malaria burden.
+      </p>
+      <ul>
+        <li>Designed compartmental malaria transmission model structures.</li>
+        <li>Assessed intervention strategies for malaria burden reduction.</li>
+        <li>Explored the role of vector control, treatment and environmental factors.</li>
+        <li>Generated evidence to support targeted malaria control planning.</li>
+      </ul>
+    </div>
+
+    <div class="card project malaria">
+      <h3>Malaria Intervention Mix Scenario Analysis</h3>
+      <p class="project-role">Role: Modelling Analyst</p>
+      <p>
+        Conducted modelling analysis to compare the projected impact of different malaria intervention combinations,
+        including LLINs, IRS, larviciding and case management, on malaria transmission and disease burden.
+      </p>
+      <ul>
+        <li>Modelled alternative intervention coverage and efficacy scenarios.</li>
+        <li>Assessed the combined effects of vector control and case management.</li>
+        <li>Translated model outputs into programme-relevant recommendations.</li>
+        <li>Supported evidence-based prioritisation of malaria control strategies.</li>
+      </ul>
+    </div>
+
+    <div class="card project malaria">
+      <h3>Spatio-Temporal Modelling of Malaria Risk</h3>
+      <p class="project-role">Role: Health Data / Geospatial Analyst</p>
+      <p>
+        Contributed to spatio-temporal modelling of malaria risk using local health-system data to identify geographic
+        patterns, risk variation and evidence for targeted malaria interventions in Kano and Lagos States.
+      </p>
+      <ul>
+        <li>Supported analysis of routine malaria data.</li>
+        <li>Contributed to disease risk mapping and spatial interpretation.</li>
+        <li>Generated evidence for geographically targeted malaria control.</li>
+        <li>Supported translation of analytical findings into research outputs.</li>
+      </ul>
+    </div>
+
+    <div class="card project vaccine">
+      <h3>Diphtheria Vaccine Impact Modelling</h3>
+      <p class="project-role">Role: Modelling Research Contributor</p>
+      <p>
+        Contributed to vaccine-impact modelling research assessing the potential effect of introducing a booster dose
+        into routine immunisation for strengthening diphtheria control in Nigeria.
+      </p>
+      <ul>
+        <li>Supported modelling of vaccination scenarios.</li>
+        <li>Explored the potential population-level effect of booster vaccination.</li>
+        <li>Contributed to evidence generation for immunisation policy discussions.</li>
+        <li>Supported manuscript development and technical interpretation.</li>
+      </ul>
+    </div>
+
+    <div class="card project survey">
+      <h3>Sproxil Malaria Consumer Survey Analytics</h3>
+      <p class="project-role">Role: Technical Lead / Survey Analytics Supervisor</p>
+      <p>
+        Led technical analysis for a large-scale malaria consumer survey focused on malaria knowledge, prevention
+        practices, care-seeking behaviour and medicine verification among consumers.
+      </p>
+      <ul>
+        <li>Supervised data cleaning, recoding and analytical variable derivation.</li>
+        <li>Guided descriptive analysis, weighting and tabulation.</li>
+        <li>Led inferential analysis including bivariate analysis and logistic regression.</li>
+        <li>Supported geospatial analysis and policy-facing insight generation.</li>
+      </ul>
+    </div>
+
+    <div class="card project outbreak">
+      <h3>Lassa Fever Seasonality and Trend Analysis</h3>
+      <p class="project-role">Role: Modelling and Analytical Contributor</p>
+      <p>
+        Contributed to research analysing the seasonality and trend of Lassa fever in Nigeria from 2019 to 2023,
+        including modelling analysis of the potential impact of rapid point-of-care diagnostic testing.
+      </p>
+      <ul>
+        <li>Supported infectious disease trend interpretation.</li>
+        <li>Contributed to modelling analysis for diagnostic intervention impact.</li>
+        <li>Supported evidence generation for outbreak preparedness and response.</li>
+        <li>Contributed to a peer-reviewed research output.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+  <section class="section" id="publications">
+  <h2>Publications and Research Outputs</h2>
+
+  <div class="publication-row">
+    <div class="card publication-card">
+      <h3>Deciphering the Seasonality and Trend of Lassa Fever in Nigeria</h3>
+      <p>
+        Oladayo, D. A., Simiat, T. A., Nwadiuto, C. O., Gbenga, A. A.,
+        Obi, E. C., Patrick, A., Magbagbeola, D., & Olufunmilayo, F. (2025).
+      </p>
+      <p>
+        <strong>Journal:</strong> Journal of Interventional Epidemiology and Public Health,
+        8(ConfProc5):00217.
+      </p>
+      <p>
+        <strong>DOI:</strong>
+        <a href="https://doi.org/10.37432/jieph-confpro5-00217" target="_blank">
+          10.37432/jieph-confpro5-00217
+        </a>
+      </p>
+    </div>
+
+    <div class="card publication-card">
+      <h3>Spatio-temporal Modelling of Malaria Risk in Kano and Lagos States</h3>
+      <p>
+        Olamide, A., Ebuka, N., Idim, G., Ganiyat, E., Obi, C., Koko, A.,
+        Dupsy, A., Ifeoma, E., Chukwu, O., Onyebuchi, O., Ezra, G.,
+        & Chijioke, K. (2025).
+      </p>
+      <p>
+        <strong>Title:</strong> Spatio-temporal modelling of malaria risk in Kano and Lagos States
+        using local health system data.
+      </p>
+      <p>
+        <strong>DOI:</strong>
+        <a href="https://doi.org/10.1186/s12982-025-00945-4" target="_blank">
+          10.1186/s12982-025-00945-4
+        </a>
+      </p>
+    </div>
+
+    <div class="card publication-card">
+      <h3>Strengthening Diphtheria Control in Nigeria</h3>
+      <p>
+        Obi, E. C. et al.
+      </p>
+      <p>
+        <strong>Title:</strong> Strengthening Diphtheria Control in Nigeria:
+        Evaluating the Impact of Adding a Booster Dose to Routine Immunisation.
+      </p>
+      <p>
+        <strong>Status:</strong> Manuscript in preparation.
+      </p>
+    </div>
+  </div>
+</section>
+
+  <section class="section" id="education">
+    <h2>Education</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>MSc Data Science</h3>
+        <p>University of East London, United Kingdom</p>
+        <strong>In view</strong>
+      </div>
+
+      <div class="card">
+        <h3>MSc One Health & Disease Modelling</h3>
+        <p>University of Port Harcourt, Nigeria</p>
+        <strong>In view</strong>
+      </div>
+
+      <div class="card">
+        <h3>BSc Industrial Physics</h3>
+        <p>Federal University of Technology, Owerri</p>
+        <strong>2012</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light-section">
+    <h2>Technical Tools</h2>
+
+    <div class="skills">
+      <span>R</span>
+      <span>Python</span>
+      <span>MATLAB</span>
+      <span>C#</span>
+      <span>Microsoft Excel</span>
+      <span>Regression Analysis</span>
+      <span>Time-Series Analysis</span>
+      <span>SEIR Models</span>
+      <span>Geospatial Analysis</span>
+      <span>Survey Analytics</span>
+      <span>Monitoring & Evaluation</span>
+      <span>Scenario Analysis</span>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Me</h2>
+    <p>Available for Senior Health Data Scientist, Senior Research Associate, Infectious Disease Modeller and Programme Analytics roles.</p>
+
+    <div class="contact-box">
+      <p><strong>Email:</strong> <a href="mailto:emenikecharles2@gmail.com">emenikecharles2@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+2348136660898">+234 813 666 0898</a></p>
+      <p><strong>Location:</strong> Abuja, Nigeria</p>
+      <p><strong>LinkedIn:</strong> linkedin.com/in/emenike-charles-4242ab88</p>
+      <p><strong>GitHub:</strong> Add your GitHub profile link here</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Emenike Charles Obi. All rights reserved.</p>
+  </footer>
+
+  <script src="Javascript/scripts.js"></script>
+</body>
+</html>
